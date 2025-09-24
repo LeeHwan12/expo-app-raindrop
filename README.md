@@ -1,50 +1,33 @@
-# Welcome to your Expo app 👋
+🌧️ RN Rain Simulation
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+React Native(Expo) 기반의 비 시뮬레이션 앱입니다.
+실시간 애니메이션 + 배경 색상 변화 + 환경 사운드(폭우/이슬비)를 지원합니다.
 
-## Get started
+✨ 주요 기능
 
-1. Install dependencies
+💧 빗줄기 애니메이션: Animated API로 자연스러운 낙하 및 바닥 파동 표현
 
-   ```bash
-   npm install
-   ```
+🌊 파동 효과: 빗방울이 바닥에 닿으면 원형 파동 확산
 
-2. Start the app
+🎵 사운드 지원: expo-av를 이용해 폭우/이슬비 배경음 재생
 
-   ```bash
-   npx expo start
-   ```
+🌗 배경 색상 변화: 폭우일 땐 어두운 배경, 이슬비일 땐 밝은 톤
 
-In the output, you'll find options to open the app in a
+🔄 랜덤 모드 전환: 8~20초 간격으로 폭우 ↔ 이슬비 자동 변경
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+🛠️ 기술 스택
 
-## Get a fresh project
+React Native (Expo)
 
-When you're ready, run:
+expo-av: 오디오 재생 및 볼륨 제어
 
-```bash
-npm run reset-project
-```
+Animated API: 낙하, 파동, 배경색 전환 등 애니메이션 처리
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+TypeScript (선택)
 
-## Learn more
+📸 시연 화면 (예시)
 
-To learn more about developing your project with Expo, look at the following resources:
+폭우 모드: 빠른 빗줄기 + 작은 파동 + 어두운 배경 + 큰 빗소리
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+이슬비 모드: 느린 빗줄기 + 큰 파동 + 밝은 배경 + 잔잔한 빗소리
